@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/overlayRoot"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:gravity="center">
+
+    <!-- Main bubble button -->
+    <FrameLayout
+        android:id="@+id/bubbleFrame"
+        android:layout_width="72dp"
+        android:layout_height="72dp"
+        android:background="@drawable/bubble_idle">
+
+        <TextView
+            android:id="@+id/tvIcon"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:text="▶"
+            android:textSize="26sp"
+            android:textColor="#FFFFFF"
+            android:gravity="center"
+            android:textStyle="bold" />
+    </FrameLayout>
+
+    <!-- Small label under bubble -->
+    <TextView
+        android:id="@+id/tvLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="TAP TO START"
+        android:textSize="9sp"
+        android:textStyle="bold"
+        android:textColor="#CCFFFFFF"
+        android:letterSpacing="0.1"
+        android:layout_marginTop="4dp"
+        android:background="@drawable/label_bg"
+        android:paddingStart="6dp"
+        android:paddingEnd="6dp"
+        android:paddingTop="2dp"
+        android:paddingBottom="2dp" />
+
+</LinearLayout>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Fruit Bot</string>
+    <string name="accessibility_desc">Dispatches swipe gestures to auto-slice fruits in Fruit Ninja.</string>
+</resources>
